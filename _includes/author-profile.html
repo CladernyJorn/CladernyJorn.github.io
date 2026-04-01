@@ -203,6 +203,9 @@
       {% if author.googlescholar %}
         <a href="{{ author.googlescholar }}"><i class="fas fa-fw fa-graduation-cap"></i></a>
       {% endif %}
+      {% if author.cv %}
+        <a href="{{ author.cv }}"><span class="fa-fw" style="display: inline-block; text-align: center; font-weight: bold; font-family: sans-serif;">CV</span></a>
+      {% endif %}
       {% if author.pubmed %}
         <a href="{{ author.pubmed }}"><i class="ai ai-pubmed-square ai-fw"></i></a>
       {% endif %}
