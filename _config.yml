@@ -6,29 +6,29 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Jiajun Zhang"
+title                    : "Jianke Zhang"
 description              : "Building Agentic AI"
-repository               : "Speakn0w/Speakn0w.github.io"
+repository               : "CladernyJorn/cladernyjorn.github.io/"
 google_scholar_stats_use_cdn : true
 
 # google analytics
-google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
+google_analytics_id      : G-C9KD8TVFWM # get google_analytics_id from https://analytics.google.com/analytics/
 
 # SEO Related
-google_site_verification :  # get google_site_verification from https://search.google.com/search-console/about
-bing_site_verification   :  # get bing_site_verification from https://www.bing.com/webmasters/about
+google_site_verification : google5b4e626161522226.html # get google_site_verification from https://search.google.com/search-console/about
+bing_site_verification   : 456684B7C3FE2C4D751672A5AA9782D0 # get bing_site_verification from https://www.bing.com/webmasters/about
 baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.baidu.com/login/index?u=/site/index
 
 # Site Author
 author:
-  name             : "Jiajun Zhang"
+  name             : "Jianke Zhang"
   avatar           : "images/avatar.jpg"
-  bio              : "University of Science and Technology of China"
+  bio              : "Tsinghua University, Institute for Interdisciplinary Information Sciences"
   location         : "Beijing, China"
   employer         :
   pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?view_op=list_works&hl=zh-CN&hl=zh-CN&user=gpiGKXMAAAAJ"
-  email            : "zhangjiajun519@gmail.com"
+  googlescholar    : "https://scholar.google.com/citations?user=6is33pIAAAAJ&hl=zh-CN"
+  email            : "zhangjianke53@gmail.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -37,7 +37,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "Speakn0w"
+  github           : "CladernyJorn"
   google_plus      :
   keybase          :
   instagram        :
