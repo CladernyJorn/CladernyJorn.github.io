@@ -5,8 +5,8 @@
 <!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Internship</div><img src='images/qwen_logo.png' alt="Qwen Team" width="100%"></div></div>
 <div class='paper-box-text' markdown="1"> -->
 
-**Research Intern @ Qwen Team**, Alibaba Group <img src='images/qwen-logo.jpg' alt='Qwen logo' style='height: 1.1em; width: auto; vertical-align: middle; margin-left: 0.35em;'> \\
-*Mar 2025 – Oct 2025* &nbsp; | &nbsp; China
+<img src='images/qwen-logo.jpg' alt='Qwen logo' style='height: 2em; width: auto; vertical-align: middle; margin-left: 0.35em;'> **Research Intern @ Qwen Team**, Alibaba Group \\
+*Mar 2025 – Oct 2025* &nbsp; | &nbsp; Beijing, China
 
 - Built an **evaluation framework for [VLM4VLA](#pub-vlm4vla)**, validating vision-language models on robotic operation tasks.
 - **[Qwen3-VL Technical Report](https://arxiv.org/abs/2511.21631)**: contributor to Qwen3-VL project, participated in enhancing embodied understanding in VLMs, including data collection and processing with spatial-position annotations from embodied tasks.
@@ -17,8 +17,8 @@
 
 <!-- <div class='paper-box'><div class='paper-box-text' markdown="1"> -->
 
-**Research Intern @ Seed Robotics**, ByteDance Group** <img src='images/seed-logo.jpg' alt='Qwen logo' style='height: 1.1em; width: auto; vertical-align: middle; margin-left: 0.35em;'>\\
-*Oct 2025 – Present* &nbsp; | &nbsp; China
+<img src='images/qwen-logo.jpg' alt='Qwen logo' style='height: 3em; width: auto; vertical-align: middle; margin-left: 0.35em;'>**Research Intern @ Seed Robotics**, ByteDance Group**\\
+*Oct 2025 – Present* &nbsp; | &nbsp; Beijing, China
 
 - **[BagelVLA](#pub-bagelvla)**: **large unified MLLM in VLA** with Bagel for long-horizon manipulation, covering understanding, world modeling, and robotic control.
 - (Recently working on): Exploring mechanisms of **unified models + world models + action** in VLA architecture for next-generation VLA design.
