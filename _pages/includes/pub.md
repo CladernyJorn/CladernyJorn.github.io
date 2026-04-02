@@ -4,7 +4,7 @@
 
 
 <a id="pub-bagelvla"></a>
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/bagelvla.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/bagelvla.png' alt="paper image" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**BagelVLA: Enhancing Long-Horizon Manipulation via Interleaved Vision-Language-Action Generation**](https://cladernyjorn.github.io/BagelVLA.github.io/) \\
@@ -83,7 +83,7 @@ ICML 2025 | [Paper](https://arxiv.org/abs/2501.18867) | [Code](https://github.co
 
 [**Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations**](https://arxiv.org/abs/2412.14803) \\
 Yucheng Hu\*, Yanjiang Guo\*, Pengchao Wang, Xiaoyu Chen, Yen-Jen Wang, **Jianke Zhang**, Koushil Sreenath, Chaochao Lu, Jianyu Chen \\
-ICML 2025 Spotlight | [Paper](https://arxiv.org/abs/2412.14803)
+ICML 2025 Spotlight | [Paper](https://arxiv.org/abs/2412.14803) | [Project](https://video-prediction-policy.github.io/) | [Code](https://github.com/roboterax/video-prediction-policy) | [Twitter](https://video-prediction-policy.github.io/) | [机器之心](https://mp.weixin.qq.com/s/JF6TLmHBguOCt3JyfAXVUg)
 
 - **Intro**: VPP uses predictive representations from video diffusion models to improve generalization in robotic policy learning and dexterous manipulation.
 

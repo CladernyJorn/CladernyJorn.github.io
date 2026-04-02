@@ -1,32 +1,30 @@
-# ⚙️ Engineering Experience
+# ⚙️ Experience
 
-## 💼 Internships
+<!-- ## 💼 Internships -->
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Internship</div><img src='images/qwen_logo.png' alt="Qwen Team" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Internship</div><img src='images/qwen_logo.png' alt="Qwen Team" width="100%"></div></div>
+<div class='paper-box-text' markdown="1"> -->
 
-**Research Intern @ Qwen Team**, Alibaba Group \\
+**Research Intern @ Qwen Team**, Alibaba Group <img src='images/qwen_logo.jpg' alt='Qwen logo' style='height: 1.1em; width: auto; vertical-align: middle; margin-left: 0.35em;'> \\
 *Mar 2025 – Oct 2025* &nbsp; | &nbsp; China
 
 - Built an **evaluation framework for [VLM4VLA](#pub-vlm4vla)**, validating vision-language models on robotic operation tasks.
-- Contribute to **Qwen3-VL**: enhanced embodied understanding in VLMs, including data collection and processing with spatial-position annotations from embodied tasks.
+- **[Qwen3-VL Technical Report](https://arxiv.org/abs/2511.21631)**: contributor to Qwen3-VL project, participated in enhancing embodied understanding in VLMs, including data collection and processing with spatial-position annotations from embodied tasks.
 
 
-[![](https://img.shields.io/github/stars/QwenLM/Qwen?style=social&label=Qwen)](https://github.com/QwenLM/Qwen)
+<!-- </div>
+</div> -->
 
-</div>
-</div>
+<!-- <div class='paper-box'><div class='paper-box-text' markdown="1"> -->
 
-<div class='paper-box'><div class='paper-box-text' markdown="1">
-
-**Research Intern @ Seed Robotics, ByteDance Group** \\
+**Research Intern @ Seed Robotics**, ByteDance Group** <img src='images/seed_logo.jpg' alt='Qwen logo' style='height: 1.1em; width: auto; vertical-align: middle; margin-left: 0.35em;'>\\
 *Oct 2025 – Present* &nbsp; | &nbsp; China
 
-- [BagelVLA](#pub-bagelvla): **large unified MLLM in VLA** with Bagel for long-horizon manipulation, covering understanding, world modeling, and robotic control.
+- **[BagelVLA](#pub-bagelvla)**: **large unified MLLM in VLA** with Bagel for long-horizon manipulation, covering understanding, world modeling, and robotic control.
 - (Recently working on): Exploring mechanisms of **unified models + world models + action** in VLA architecture for next-generation VLA design.
 
-</div>
-</div>
+<!-- </div>
+</div> -->
 
 <!-- <div class='paper-box'><div class='paper-box-text' markdown="1">
 
