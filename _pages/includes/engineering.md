@@ -47,10 +47,10 @@ Author Group (incl. **Your Name**)
 </div>
 
 
-## 🌐 Open-Source Contributions
+<!-- ## 🌐 Open-Source Contributions
 
 - **[Project / Repo Name]** &nbsp; [![](https://img.shields.io/github/stars/YOUR_USERNAME/YOUR_REPO?style=social)](https://github.com/YOUR_USERNAME/YOUR_REPO) \\
   [One-line description of your contribution, e.g., "Implemented X feature / Fixed Y bug / Maintained Z module"].
 
 - **[Project / Repo Name]** &nbsp; [![](https://img.shields.io/github/stars/QwenLM/REPO?style=social)](https://github.com/QwenLM/REPO) \\
-  [One-line description].
+  [One-line description]. -->

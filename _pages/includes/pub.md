@@ -1,18 +1,17 @@
 # 📝 Publications
 
-## 🖥️ Code Intelligence
+## 🖥️ (* indicates equal contribution)
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/paper_c3bench.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/vlm4vla.png' alt="paper image" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[**Evaluating and Achieving Controllable Code Completion in Code LLM**](https://arxiv.org/abs/2601.15879) \\
-**Jiajun Zhang**, Zeyu Cui, Lei Zhang, Jian Yang, Jiaxi Yang, Qiang Liu, Zilei Wang, Binyuan Hui, Liang Wang, Junyang Lin
+[**VLM4VLA: Revisiting Vision-Language-Models in Vision-Language-Action Models**](https://cladernyjorn.github.io/VLM4VLA.github.io/) \\
+**Jianke Zhang**, Xiaoyu Chen, Qiuyue Wang, Mingsheng Li, Yanjiang Guo, Yucheng Hu, Jiajun Zhang, Shuai Bai, Junyang Lin, Jianyu Chen \\
+[![arXiv](https://img.shields.io/badge/arXiv-2601.03309-b31b1b.svg)](https://arxiv.org/abs/2601.03309) | [Project](https://cladernyjorn.github.io/VLM4VLA.github.io/) | [Code](https://github.com/CladernyJorn/VLM4VLA) | [Twitter](https://x.com/GYanjiang/status/2011264395595198626?s=20) | [Talk](https://x.com/RoboPapers/status/2028500327201120359?s=20)
 
-- **TL;DR**: We present C3-Bench, the first instruction-guided code completion benchmark with 2,195 tasks, revealing substantial gaps in instruction-following capabilities between open-source and proprietary models during code completion.
+- **TL;DR**: We systematically evaluate how the base VLM affect the performance of VLA. We posit that there is a fundamental vision gap between the VQA capabilities of VLMs and actual action control.
 
-[![arXiv](https://img.shields.io/badge/arXiv-2601.15879-b31b1b.svg)](https://arxiv.org/abs/2601.15879)
-
-<details><summary>📖 BibTeX</summary>
+<!-- <details><summary>📖 BibTeX</summary>
 <pre>
 @article{zhang2026c3bench,
   title     = {Evaluating and Achieving Controllable Code Completion in Code LLM},
@@ -21,35 +20,97 @@
   year      = {2026}
 }
 </pre>
-</details>
+</details> -->
 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/paper_sri.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/bagelvla.png' alt="paper image" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[**From Completion to Editing: Unlocking Context-Aware Code Infilling via Search-and-Replace Instruction Tuning**](https://arxiv.org/abs/2601.13384) \\
-**Jiajun Zhang**, Zeyu Cui, Jiaxi Yang, Lei Zhang, Yuheng Jing, Zeyao Ma, Tianyi Bai, Binyuan Hui, Qiang Liu, Zilei Wang, Liang Wang, Junyang Lin
+[**BagelVLA: Enhancing Long-Horizon Manipulation via Interleaved Vision-Language-Action Generation**](https://arxiv.org/abs/2602.09849) \\
+Yucheng Hu*, Jianke Zhang*, Yuanfei Luo, Yanjiang Guo, Xiaoyu Chen, Xinshu Sun, Kun Feng, Qingzhou Lu, Sheng Chen, Yangang Zhang, Wei Li, Jianyu Chen \\
+[![arXiv](https://img.shields.io/badge/arXiv-2602.09849-b31b1b.svg)](https://arxiv.org/abs/2602.09849) | [Project](https://cladernyjorn.github.io/BagelVLA.github.io/)
 
-- **TL;DR**: We propose Search-and-Replace Infilling (SRI), a framework that internalizes agentic verification-and-editing into a single-pass inference process, enabling Chat models to surpass the completion performance of their Base counterparts with minimal data.
+- **TL;DR**: As the first attempt to adapt large unified understanding-generation models for generative VLA (Unified-Action-Model), we proposed an Interleaved Planning approach (Text-Visual-Action Chain of Thought) to boost long-horizon action tasks.
 
-[![arXiv](https://img.shields.io/badge/arXiv-2601.13384-b31b1b.svg)](https://arxiv.org/abs/2601.13384)
-
-<details><summary>📖 BibTeX</summary>
-<pre>
-@article{zhang2026sri,
-  title     = {From Completion to Editing: Unlocking Context-Aware Code Infilling via Search-and-Replace Instruction Tuning},
-  author    = {Jiajun Zhang and Zeyu Cui and Jiaxi Yang and Lei Zhang and Yuheng Jing and Zeyao Ma and Tianyi Bai and Binyuan Hui and Qiang Liu and Zilei Wang and Liang Wang and Junyang Lin},
-  journal   = {arXiv preprint arXiv:2601.13384},
-  year      = {2026}
-}
-</pre>
-</details>
 
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[**UniCoD: Enhancing Robot Policy via Unified Continuous and Discrete Representation Learning**](https://arxiv.org/abs/2510.10642) \\
+**Jianke Zhang**\*, Yucheng Hu\*, Yanjiang Guo, Xiaoyu Chen, Yichen Liu, Wenna Chen, Chaochao Lu, Jianyu Chen \\
+Under Review (ICML 2026) | [![arXiv](https://img.shields.io/badge/arXiv-2510.10642-b31b1b.svg)](https://arxiv.org/abs/2510.10642) | [Paper](https://arxiv.org/abs/2510.10642)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[**PlotCraft: Pushing the Limits of LLMs for Complex and Interactive Data Visualization**](https://arxiv.org/abs/2511.00010) \\
+**Jiajun Zhang**\*, **Jianke Zhang**\*, Zeyu Cui, Jiaxi Yang, Lei Zhang, Binyuan Hui, Qiang Liu, Zilei Wang, Liang Wang, Junyang Lin \\
+Under Review (ICML 2026) | [![arXiv](https://img.shields.io/badge/arXiv-2511.00010-b31b1b.svg)](https://arxiv.org/abs/2511.00010) | [Paper](https://arxiv.org/abs/2511.00010) | [Repo](https://github.com/Speakn0w/PlotCraft-Benchmark)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[**UP-VLA: A Unified Understanding and Prediction Model for Embodied Agent**](https://arxiv.org/abs/2501.18867) \\
+**Jianke Zhang**\*, Yanjiang Guo\*, Yucheng Hu\*, Xiaoyu Chen, Xiang Zhu, Jianyu Chen \\
+ICML 2025 | [![arXiv](https://img.shields.io/badge/arXiv-2501.18867-b31b1b.svg)](https://arxiv.org/abs/2501.18867) | [Paper](https://arxiv.org/abs/2501.18867)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[**Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations**](https://arxiv.org/abs/2412.14803) \\
+Yucheng Hu\*, Yanjiang Guo\*, Pengchao Wang, Xiaoyu Chen, Yen-Jen Wang, **Jianke Zhang**, Koushil Sreenath, Chaochao Lu, Jianyu Chen \\
+ICML 2025 Spotlight | [![arXiv](https://img.shields.io/badge/arXiv-2412.14803-b31b1b.svg)](https://arxiv.org/abs/2412.14803) | [Paper](https://arxiv.org/abs/2412.14803)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[**Improving Vision-Language-Action Model with Online Reinforcement Learning**](https://arxiv.org/abs/2501.16664) \\
+Yanjiang Guo\*, **Jianke Zhang**\*, Xiaoyu Chen\*, Xiang Ji, Yen-Jen Wang, Yucheng Hu, Jianyu Chen \\
+ICRA 2025 | [![arXiv](https://img.shields.io/badge/arXiv-2501.16664-b31b1b.svg)](https://arxiv.org/abs/2501.16664) | [Paper](https://arxiv.org/abs/2501.16664)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[**HiRT: Enhancing Robotic Control with Hierarchical Robot Transformers**](https://arxiv.org/abs/2410.05273) \\
+**Jianke Zhang**\*, Yanjiang Guo\*, Xiaoyu Chen, Yen-Jen Wang, Yucheng Hu, Chengming Shi, Jianyu Chen \\
+CoRL 2024 | [![arXiv](https://img.shields.io/badge/arXiv-2410.05273-b31b1b.svg)](https://arxiv.org/abs/2410.05273) | [Paper](https://arxiv.org/abs/2410.05273)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[**Prediction with Action: Visual Policy Learning via Joint Denoising Process**](https://arxiv.org/abs/2411.18179) \\
+Yanjiang Guo\*, Yucheng Hu\*, **Jianke Zhang**, Yen-Jen Wang, Xiaoyu Chen, Chaochao Lu, Jianyu Chen \\
+NeurIPS 2024 | [![arXiv](https://img.shields.io/badge/arXiv-2411.18179-b31b1b.svg)](https://arxiv.org/abs/2411.18179) | [Paper](https://arxiv.org/abs/2411.18179)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[**Cross-modal Adapter for Vision-Language Retrieval**](https://doi.org/10.1016/j.patcog.2024.111144) \\
+Haojun Jiang, **Jianke Zhang**, Rui Huang, Chunjiang Ge, Zanlin Ni, Jiwen Lu, Shiji Song, Gao Huang \\
+Pattern Recognition | [Paper](https://doi.org/10.1016/j.patcog.2024.111144)
+
+</div>
+</div>
+
+<!--
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2025</div><img src='images/paper_plotcraft.png' alt="paper image" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -99,7 +160,79 @@ Lei Zhang, Jiaxi Yang, Min Yang, Jian Yang, Mouxiang Chen, **Jiajun Zhang**, Zey
 </div>
 </div>
 
-## 🔍 Search and Graph
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[**UniCoD: Enhancing Robot Policy via Unified Continuous and Discrete Representation Learning**](https://arxiv.org/abs/2510.10642) \\
+**Jianke Zhang**\*, Yucheng Hu\*, Yanjiang Guo, Xiaoyu Chen, Yichen Liu, Wenna Chen, Chaochao Lu, Jianyu Chen \\
+Under Review (ICML 2026) | [![arXiv](https://img.shields.io/badge/arXiv-2510.10642-b31b1b.svg)](https://arxiv.org/abs/2510.10642) | [Paper](https://arxiv.org/abs/2510.10642)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[**PlotCraft: Pushing the Limits of LLMs for Complex and Interactive Data Visualization**](https://arxiv.org/abs/2511.00010) \\
+**Jiajun Zhang**\*, **Jianke Zhang**\*, Zeyu Cui, Jiaxi Yang, Lei Zhang, Binyuan Hui, Qiang Liu, Zilei Wang, Liang Wang, Junyang Lin \\
+Under Review (ICML 2026) | [![arXiv](https://img.shields.io/badge/arXiv-2511.00010-b31b1b.svg)](https://arxiv.org/abs/2511.00010) | [Paper](https://arxiv.org/abs/2511.00010) | [Repo](https://github.com/Speakn0w/PlotCraft-Benchmark)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[**UP-VLA: A Unified Understanding and Prediction Model for Embodied Agent**](https://arxiv.org/abs/2501.18867) \\
+**Jianke Zhang**\*, Yanjiang Guo\*, Yucheng Hu\*, Xiaoyu Chen, Xiang Zhu, Jianyu Chen \\
+ICML 2025 | [![arXiv](https://img.shields.io/badge/arXiv-2501.18867-b31b1b.svg)](https://arxiv.org/abs/2501.18867) | [Paper](https://arxiv.org/abs/2501.18867)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[**Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations**](https://arxiv.org/abs/2412.14803) \\
+Yucheng Hu\*, Yanjiang Guo\*, Pengchao Wang, Xiaoyu Chen, Yen-Jen Wang, **Jianke Zhang**, Koushil Sreenath, Chaochao Lu, Jianyu Chen \\
+ICML 2025 Spotlight | [![arXiv](https://img.shields.io/badge/arXiv-2412.14803-b31b1b.svg)](https://arxiv.org/abs/2412.14803) | [Paper](https://arxiv.org/abs/2412.14803)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[**Improving Vision-Language-Action Model with Online Reinforcement Learning**](https://arxiv.org/abs/2501.16664) \\
+Yanjiang Guo\*, **Jianke Zhang**\*, Xiaoyu Chen\*, Xiang Ji, Yen-Jen Wang, Yucheng Hu, Jianyu Chen \\
+ICRA 2025 | [![arXiv](https://img.shields.io/badge/arXiv-2501.16664-b31b1b.svg)](https://arxiv.org/abs/2501.16664) | [Paper](https://arxiv.org/abs/2501.16664)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[**HiRT: Enhancing Robotic Control with Hierarchical Robot Transformers**](https://arxiv.org/abs/2410.05273) \\
+**Jianke Zhang**\*, Yanjiang Guo\*, Xiaoyu Chen, Yen-Jen Wang, Yucheng Hu, Chengming Shi, Jianyu Chen \\
+CoRL 2024 | [![arXiv](https://img.shields.io/badge/arXiv-2410.05273-b31b1b.svg)](https://arxiv.org/abs/2410.05273) | [Paper](https://arxiv.org/abs/2410.05273)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[**Prediction with Action: Visual Policy Learning via Joint Denoising Process**](https://arxiv.org/abs/2411.18179) \\
+Yanjiang Guo\*, Yucheng Hu\*, **Jianke Zhang**, Yen-Jen Wang, Xiaoyu Chen, Chaochao Lu, Jianyu Chen \\
+NeurIPS 2024 | [![arXiv](https://img.shields.io/badge/arXiv-2411.18179-b31b1b.svg)](https://arxiv.org/abs/2411.18179) | [Paper](https://arxiv.org/abs/2411.18179)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+[**Cross-modal Adapter for Vision-Language Retrieval**](https://doi.org/10.1016/j.patcog.2024.111144) \\
+Haojun Jiang, **Jianke Zhang**, Rui Huang, Chunjiang Ge, Zanlin Ni, Jiwen Lu, Shiji Song, Gao Huang \\
+Pattern Recognition | [Paper](https://doi.org/10.1016/j.patcog.2024.111144)
+
+</div>
+</div>
+
+<!--
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/paper_citation.png' alt="paper image" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
