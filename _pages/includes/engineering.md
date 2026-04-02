@@ -27,7 +27,7 @@
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-text' markdown="1">
+<!-- <div class='paper-box'><div class='paper-box-text' markdown="1">
 
 **PhD Student / Researcher @ ISR LAB, Tsinghua University** \\
 *Oct 2023 – Present* &nbsp; | &nbsp; Beijing, China
@@ -58,7 +58,7 @@
 - Proposed multi-modal weight-sharing mechanisms in adapter modules to improve early fusion of image-text representations.
 
 </div>
-</div>
+</div> -->
 
 
 <!-- ## 🌐 Open-Source Contributions

@@ -1,6 +1,6 @@
 # 📝 Publications
 
-## 🖥️ * indicates equal contribution, Sorted by publication date
+## 🖥️ * indicates equal contribution, sorted by publication date
 
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/bagelvla.png' alt="paper image" width="100%"></div></div>
@@ -160,6 +160,7 @@ Pattern Recognition | [Paper](https://doi.org/10.1016/j.patcog.2024.111144) | [C
 
 </div>
 </div>
+-->
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2025</div><img src='images/paper_sweflow.png' alt="paper image" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -390,3 +391,4 @@ Binyuan Hui\*, Jian Yang\*, Zeyu Cui, Jiaxi Yang, Dayiheng Liu, Lei Zhang, Tiany
 
 </div>
 </div>
+-->
