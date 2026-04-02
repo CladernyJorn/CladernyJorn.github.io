@@ -18,6 +18,7 @@
 <!-- - **Third Prize**, International Genetic Engineering Machine Design Competition (iGEM) (Oct 2021) -->
 - **First Prize × 2**, 35th and 36th Chinese Physics Olympiad (CPHO) Semi-finals, Beijing Division (Oct 2018, Oct 2019)
 
+<span class='anchor' id='other'></span>
 
 # 💼 Service Experience
 

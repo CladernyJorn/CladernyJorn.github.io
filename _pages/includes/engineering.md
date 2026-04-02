@@ -17,7 +17,7 @@
 
 <!-- <div class='paper-box'><div class='paper-box-text' markdown="1"> -->
 
-<img src='images/seed-logo.jpg' alt='Qwen logo' style='height: 3em; width: auto; vertical-align: middle; margin-left: 0.35em;'> **Research Intern @ Seed Robotics, ByteDance Group**\\
+<img src='images/seed-logo.jpg' alt='Qwen logo' style='height: 4em; width: auto; vertical-align: middle; margin-left: 0.35em;'> **Research Intern @ Seed Robotics, ByteDance Group**\\
 *Oct 2025 – Present* &nbsp; | &nbsp; Beijing, China
 
 - **[BagelVLA](#pub-bagelvla)**: large unified MLLM in VLA with Bagel for long-horizon manipulation, covering understanding, world modeling, and robotic control.
