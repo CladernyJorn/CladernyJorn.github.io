@@ -5,43 +5,57 @@
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Internship</div><img src='images/qwen_logo.png' alt="Qwen Team" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**Research Intern @ Qwen Team**, Alibaba Group / DAMO Academy \\
-*20XX.XX – Present* &nbsp; | &nbsp; [Hangzhou / Remote], China
+**Research Intern @ Qwen Team**, Alibaba Group \\
+*Mar 2025 – Oct 2025* &nbsp; | &nbsp; China
 
-- Working on **[brief focus area, e.g., LLM pre-training / post-training / inference optimization]**.
-- Contributed to **[specific project or model, e.g., Qwen2.5-Coder / Qwen3]**: [one-line description].
-- [Other key responsibility or achievement].
+- Contributor in **Qwen3-VL**: enhanced embodied understanding in VLMs, including data collection and processing with spatial-position annotations from embodied tasks.
+- Built an **evaluation framework for VLM4VLA**, validating vision-language models on robotic operation tasks.
 
 [![](https://img.shields.io/github/stars/QwenLM/Qwen?style=social&label=Qwen)](https://github.com/QwenLM/Qwen)
 
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-text' markdown="1">
 
-## 📄 Technical Reports
+**Research Intern @ Seed Robotics, ByteDance Group** \\
+*Oct 2025 – Present* &nbsp; | &nbsp; China
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Tech Report</div><img src='images/report_1.png' alt="tech report image" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+- Worked on **large unified MLLM in VLA** with Bagel for long-horizon manipulation, covering understanding, world modeling, and robotic control.
+- Exploring mechanisms of **unified models + world models + action** in VLA architecture for next-generation VLA design.
 
-[**Technical Report Title**](https://arxiv.org/abs/XXXX.XXXXX) \\
-Author Group (incl. **Your Name**)
+</div>
+</div>
 
-- **Summary**: Brief description of what the report covers (model architecture, training recipe, benchmark results, etc.).
+<div class='paper-box'><div class='paper-box-text' markdown="1">
 
-[![arXiv](https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg)](https://arxiv.org/abs/XXXX.XXXXX)
-[![](https://img.shields.io/github/stars/QwenLM/YOUR_REPO?style=social&label=Repo)](https://github.com/QwenLM/YOUR_REPO)
-[![Model](https://img.shields.io/badge/🤗-Model-yellow)](https://huggingface.co/Qwen)
+**PhD Student / Researcher @ ISR LAB, Tsinghua University** \\
+*Oct 2023 – Present* &nbsp; | &nbsp; Beijing, China
 
-<details><summary>📖 BibTeX</summary>
-<pre>
-@article{qwenteam2025report,
-  title   = {Technical Report Title},
-  author  = {Author Group},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
-  year    = {2025}
-}
-</pre>
-</details>
+- Exploring **end-to-end embodied VLA models** with improved reasoning speed and fast task adaptation.
+- Investigating **fast-slow control systems**, unified VLA modeling, and online reinforcement learning for VLA.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+**Intern @ KEG LAB, Tsinghua University** \\
+*Feb 2023 – Aug 2023* &nbsp; | &nbsp; Beijing, China
+
+- Researched **pre-training algorithms for graph neural networks**.
+- Developed a codebase integrating graph algorithms, datasets, and graph sampling methods for fair comparison of graph self-supervised methods.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+**Intern @ LEAP LAB, Tsinghua University** \\
+*Sep 2022 – Mar 2023* &nbsp; | &nbsp; Beijing, China
+
+- Studied **cross-modal adapter for text-video retrieval**.
+- Proposed multi-modal weight-sharing mechanisms in adapter modules to improve early fusion of image-text representations.
 
 </div>
 </div>
