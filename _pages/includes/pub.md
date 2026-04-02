@@ -25,87 +25,110 @@
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/bagelvla.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/bagelvla.png' alt="paper image" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**BagelVLA: Enhancing Long-Horizon Manipulation via Interleaved Vision-Language-Action Generation**](https://arxiv.org/abs/2602.09849) \\
 Yucheng Hu*, Jianke Zhang*, Yuanfei Luo, Yanjiang Guo, Xiaoyu Chen, Xinshu Sun, Kun Feng, Qingzhou Lu, Sheng Chen, Yangang Zhang, Wei Li, Jianyu Chen \\
-[![arXiv](https://img.shields.io/badge/arXiv-2602.09849-b31b1b.svg)](https://arxiv.org/abs/2602.09849) | [Project](https://cladernyjorn.github.io/BagelVLA.github.io/)
+Under Review (RSS 2026) | [![arXiv](https://img.shields.io/badge/arXiv-2602.09849-b31b1b.svg)](https://arxiv.org/abs/2602.09849) | [Project](https://cladernyjorn.github.io/BagelVLA.github.io/)
 
-- **TL;DR**: As the first attempt to adapt large unified understanding-generation models for generative VLA (Unified-Action-Model), we proposed an Interleaved Planning approach (Text-Visual-Action Chain of Thought) to boost long-horizon action tasks.
-
+- **Intro**: BagelVLA interleaves text, vision, and action reasoning to improve long-horizon manipulation and planning in a unified generative VLA framework.
 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-text' markdown="1">
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/unicod.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
 [**UniCoD: Enhancing Robot Policy via Unified Continuous and Discrete Representation Learning**](https://arxiv.org/abs/2510.10642) \\
 **Jianke Zhang**\*, Yucheng Hu\*, Yanjiang Guo, Xiaoyu Chen, Yichen Liu, Wenna Chen, Chaochao Lu, Jianyu Chen \\
 Under Review (ICML 2026) | [![arXiv](https://img.shields.io/badge/arXiv-2510.10642-b31b1b.svg)](https://arxiv.org/abs/2510.10642) | [Paper](https://arxiv.org/abs/2510.10642)
 
+- **Intro**: UniCoD learns from both understanding and future-prediction pretraining, using more than 1M instructional manipulation videos to strengthen generalist robot policies.
+
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-text' markdown="1">
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/plot2craft.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
 [**PlotCraft: Pushing the Limits of LLMs for Complex and Interactive Data Visualization**](https://arxiv.org/abs/2511.00010) \\
 **Jiajun Zhang**\*, **Jianke Zhang**\*, Zeyu Cui, Jiaxi Yang, Lei Zhang, Binyuan Hui, Qiang Liu, Zilei Wang, Liang Wang, Junyang Lin \\
 Under Review (ICML 2026) | [![arXiv](https://img.shields.io/badge/arXiv-2511.00010-b31b1b.svg)](https://arxiv.org/abs/2511.00010) | [Paper](https://arxiv.org/abs/2511.00010) | [Repo](https://github.com/Speakn0w/PlotCraft-Benchmark)
 
+- **Intro**: PlotCraft benchmarks complex visualization generation with 1k tasks and 48 chart types, and introduces PlotCraftor to improve hard multi-turn plotting tasks.
+
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-text' markdown="1">
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2025</div><img src='images/upvla.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
 [**UP-VLA: A Unified Understanding and Prediction Model for Embodied Agent**](https://arxiv.org/abs/2501.18867) \\
 **Jianke Zhang**\*, Yanjiang Guo\*, Yucheng Hu\*, Xiaoyu Chen, Xiang Zhu, Jianyu Chen \\
 ICML 2025 | [![arXiv](https://img.shields.io/badge/arXiv-2501.18867-b31b1b.svg)](https://arxiv.org/abs/2501.18867) | [Paper](https://arxiv.org/abs/2501.18867)
 
+- **Intro**: UP-VLA unifies understanding and future prediction objectives to improve both semantic reasoning and spatial awareness for embodied control.
+
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-text' markdown="1">
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2025 Spotlight</div><img src='images/vpp.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
 [**Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations**](https://arxiv.org/abs/2412.14803) \\
 Yucheng Hu\*, Yanjiang Guo\*, Pengchao Wang, Xiaoyu Chen, Yen-Jen Wang, **Jianke Zhang**, Koushil Sreenath, Chaochao Lu, Jianyu Chen \\
 ICML 2025 Spotlight | [![arXiv](https://img.shields.io/badge/arXiv-2412.14803-b31b1b.svg)](https://arxiv.org/abs/2412.14803) | [Paper](https://arxiv.org/abs/2412.14803)
 
+- **Intro**: VPP uses predictive representations from video diffusion models to improve generalization in robotic policy learning and dexterous manipulation.
+
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-text' markdown="1">
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICRA 2025</div><img src='images/irevla.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
 [**Improving Vision-Language-Action Model with Online Reinforcement Learning**](https://arxiv.org/abs/2501.16664) \\
 Yanjiang Guo\*, **Jianke Zhang**\*, Xiaoyu Chen\*, Xiang Ji, Yen-Jen Wang, Yucheng Hu, Jianyu Chen \\
 ICRA 2025 | [![arXiv](https://img.shields.io/badge/arXiv-2501.16664-b31b1b.svg)](https://arxiv.org/abs/2501.16664) | [Paper](https://arxiv.org/abs/2501.16664)
 
+- **Intro**: iRe-VLA alternates reinforcement learning and supervised learning to stabilize online post-training while improving VLA adaptation in interactive environments.
+
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-text' markdown="1">
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CoRL 2024</div><img src='images/hirt.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
 [**HiRT: Enhancing Robotic Control with Hierarchical Robot Transformers**](https://arxiv.org/abs/2410.05273) \\
 **Jianke Zhang**\*, Yanjiang Guo\*, Xiaoyu Chen, Yen-Jen Wang, Yucheng Hu, Chengming Shi, Jianyu Chen \\
 CoRL 2024 | [![arXiv](https://img.shields.io/badge/arXiv-2410.05273-b31b1b.svg)](https://arxiv.org/abs/2410.05273) | [Paper](https://arxiv.org/abs/2410.05273)
 
+- **Intro**: HiRT balances low-frequency VLM reasoning with high-frequency visual control to cut latency and improve dynamic robot manipulation.
+
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-text' markdown="1">
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2024</div><img src='images/pad.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
 [**Prediction with Action: Visual Policy Learning via Joint Denoising Process**](https://arxiv.org/abs/2411.18179) \\
 Yanjiang Guo\*, Yucheng Hu\*, **Jianke Zhang**, Yen-Jen Wang, Xiaoyu Chen, Chaochao Lu, Jianyu Chen \\
 NeurIPS 2024 | [![arXiv](https://img.shields.io/badge/arXiv-2411.18179-b31b1b.svg)](https://arxiv.org/abs/2411.18179) | [Paper](https://arxiv.org/abs/2411.18179)
 
+- **Intro**: PAD unifies future image prediction and robot action generation in a joint denoising process for stronger imitation learning and real-world generalization.
+
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-text' markdown="1">
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Pattern Recognition 2025</div><img src='images/crossmodal.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
 [**Cross-modal Adapter for Vision-Language Retrieval**](https://doi.org/10.1016/j.patcog.2024.111144) \\
 Haojun Jiang, **Jianke Zhang**, Rui Huang, Chunjiang Ge, Zanlin Ni, Jiwen Lu, Shiji Song, Gao Huang \\
 Pattern Recognition | [Paper](https://doi.org/10.1016/j.patcog.2024.111144)
+
+- **Intro**: This work proposes a parameter-efficient cross-modal adapter for vision-language retrieval, improving multimodal matching without fully retraining the backbone.
 
 </div>
 </div>
