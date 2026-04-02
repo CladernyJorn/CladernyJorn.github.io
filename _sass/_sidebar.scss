@@ -133,11 +133,12 @@
 }
 
 .sidebar .author__name {
+  white-space: nowrap;
   @include breakpoint($medium) {
-    font-size: $type-size-3;
+    font-size: 1.1em;
   }
   font-family: $sans-serif;
-  font-size: $type-size-4;
+  font-size: $type-size-5;
 }
 
 .author__bio {
