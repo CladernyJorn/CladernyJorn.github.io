@@ -5,7 +5,7 @@
 <!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Internship</div><img src='images/qwen_logo.png' alt="Qwen Team" width="100%"></div></div>
 <div class='paper-box-text' markdown="1"> -->
 
-**Research Intern @ Qwen Team**, Alibaba Group <img src='images/qwen_logo.jpg' alt='Qwen logo' style='height: 1.1em; width: auto; vertical-align: middle; margin-left: 0.35em;'> \\
+**Research Intern @ Qwen Team**, Alibaba Group <img src='images/qwen-logo.jpg' alt='Qwen logo' style='height: 1.1em; width: auto; vertical-align: middle; margin-left: 0.35em;'> \\
 *Mar 2025 – Oct 2025* &nbsp; | &nbsp; China
 
 - Built an **evaluation framework for [VLM4VLA](#pub-vlm4vla)**, validating vision-language models on robotic operation tasks.
@@ -17,7 +17,7 @@
 
 <!-- <div class='paper-box'><div class='paper-box-text' markdown="1"> -->
 
-**Research Intern @ Seed Robotics**, ByteDance Group** <img src='images/seed_logo.jpg' alt='Qwen logo' style='height: 1.1em; width: auto; vertical-align: middle; margin-left: 0.35em;'>\\
+**Research Intern @ Seed Robotics**, ByteDance Group** <img src='images/seed-logo.jpg' alt='Qwen logo' style='height: 1.1em; width: auto; vertical-align: middle; margin-left: 0.35em;'>\\
 *Oct 2025 – Present* &nbsp; | &nbsp; China
 
 - **[BagelVLA](#pub-bagelvla)**: **large unified MLLM in VLA** with Bagel for long-horizon manipulation, covering understanding, world modeling, and robotic control.
