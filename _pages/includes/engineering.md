@@ -8,8 +8,9 @@
 **Research Intern @ Qwen Team**, Alibaba Group \\
 *Mar 2025 – Oct 2025* &nbsp; | &nbsp; China
 
-- Contributor in **Qwen3-VL**: enhanced embodied understanding in VLMs, including data collection and processing with spatial-position annotations from embodied tasks.
-- Built an **evaluation framework for VLM4VLA**, validating vision-language models on robotic operation tasks.
+- Built an **evaluation framework for [VLM4VLA](#pub-vlm4vla)**, validating vision-language models on robotic operation tasks.
+- Contribute to **Qwen3-VL**: enhanced embodied understanding in VLMs, including data collection and processing with spatial-position annotations from embodied tasks.
+
 
 [![](https://img.shields.io/github/stars/QwenLM/Qwen?style=social&label=Qwen)](https://github.com/QwenLM/Qwen)
 
@@ -21,8 +22,8 @@
 **Research Intern @ Seed Robotics, ByteDance Group** \\
 *Oct 2025 – Present* &nbsp; | &nbsp; China
 
-- Worked on **large unified MLLM in VLA** with Bagel for long-horizon manipulation, covering understanding, world modeling, and robotic control.
-- Exploring mechanisms of **unified models + world models + action** in VLA architecture for next-generation VLA design.
+- [BagelVLA](#pub-bagelvla): **large unified MLLM in VLA** with Bagel for long-horizon manipulation, covering understanding, world modeling, and robotic control.
+- (Recently working on): Exploring mechanisms of **unified models + world models + action** in VLA architecture for next-generation VLA design.
 
 </div>
 </div>

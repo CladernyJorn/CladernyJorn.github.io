@@ -3,11 +3,12 @@
 ## 🖥️ * indicates equal contribution, sorted by publication date
 
 
+<a id="pub-bagelvla"></a>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/bagelvla.png' alt="paper image" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**BagelVLA: Enhancing Long-Horizon Manipulation via Interleaved Vision-Language-Action Generation**](https://cladernyjorn.github.io/BagelVLA.github.io/) \\
-Yucheng Hu\*, **Jianke Zhang**, Yuanfei Luo, Yanjiang Guo, Xiaoyu Chen, Xinshu Sun, Kun Feng, Qingzhou Lu, Sheng Chen, Yangang Zhang, Wei Li, Jianyu Chen \\
+Yucheng Hu\*, **Jianke Zhang**\*, Yuanfei Luo, Yanjiang Guo, Xiaoyu Chen, Xinshu Sun, Kun Feng, Qingzhou Lu, Sheng Chen, Yangang Zhang, Wei Li, Jianyu Chen \\
 [Paper](https://arxiv.org/abs/2602.09849) | [Project](https://cladernyjorn.github.io/BagelVLA.github.io/)
 
 - **Intro**: BagelVLA interleaves text, vision, and action reasoning to improve long-horizon manipulation and planning in a unified generative VLA framework.
@@ -15,7 +16,8 @@ Yucheng Hu\*, **Jianke Zhang**, Yuanfei Luo, Yanjiang Guo, Xiaoyu Chen, Xinshu S
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/vlm4vla.png' alt="paper image" width="100%"></div></div>
+<a id="pub-vlm4vla"></a>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/vlm4vla.png' alt="paper image" width="90%" style="display:block; margin:0 auto;"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**VLM4VLA: Revisiting Vision-Language-Models in Vision-Language-Action Models**](https://cladernyjorn.github.io/VLM4VLA.github.io/) \\
@@ -50,7 +52,7 @@ Jiajun Zhang\*, **Jianke Zhang**\*, Zeyu Cui, Jiaxi Yang, Lei Zhang, Binyuan Hui
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2025</div><img src='images/unicod.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2025</div><img src='images/unicod.png' alt="paper image" width="90%" style="display:block; margin:0 auto;"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**UniCoD: Enhancing Robot Policy via Unified Continuous and Discrete Representation Learning**](https://arxiv.org/abs/2510.10642) \\
@@ -64,7 +66,7 @@ Jiajun Zhang\*, **Jianke Zhang**\*, Zeyu Cui, Jiaxi Yang, Lei Zhang, Binyuan Hui
 
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2025</div><img src='images/upvla.png' alt="paper image" width="80%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2025</div><img src='images/upvla.png' alt="paper image" width="80%" style="display:block; margin:0 auto;"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**UP-VLA: A Unified Understanding and Prediction Model for Embodied Agent**](https://arxiv.org/abs/2501.18867) \\
@@ -76,7 +78,7 @@ ICML 2025 | [Paper](https://arxiv.org/abs/2501.18867) | [Code](https://github.co
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2025 Spotlight</div><img src='images/vpp.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2025 Spotlight</div><img src='images/vpp.png' alt="paper image" width="90%" style="display:block; margin:0 auto;"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations**](https://arxiv.org/abs/2412.14803) \\
