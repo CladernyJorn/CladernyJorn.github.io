@@ -3,13 +3,26 @@
 ## 🖥️ * indicates equal contribution, sorted by publication date
 
 
+<a id="pub-uam"></a>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/uam.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**UAM: A Dual-Stream Perspective on Forgetting in VLA Training**](https://cladernyjorn.github.io/Unified-Action-Model.github.io) \\
+**Jianke Zhang**\*, Luoyuan Fei\*, Yucheng Hu\*, Xiaoyu Chen, Yanjiang Guo, Ziyang Liu, Hongbin Xu, Lan Tian, Jianyu Chen \\
+Under Review | [Paper](https://arxiv.org/abs/2605.15735) | [Project](https://cladernyjorn.github.io/Unified-Action-Model.github.io)
+
+- **Intro**: UAM studies forgetting in VLA training through a dual-stream perspective, analyzing how unified models and world models interact with actions to guide more robust VLA design.
+
+</div>
+</div>
+
 <a id="pub-bagelvla"></a>
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/bagelvla.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">RSS 2026</div><img src='images/bagelvla.png' alt="paper image" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**BagelVLA: Enhancing Long-Horizon Manipulation via Interleaved Vision-Language-Action Generation**](https://cladernyjorn.github.io/BagelVLA.github.io/) \\
 Yucheng Hu\*, **Jianke Zhang**\*, Yuanfei Luo, Yanjiang Guo, Xiaoyu Chen, Xinshu Sun, Kun Feng, Qingzhou Lu, Sheng Chen, Yangang Zhang, Wei Li, Jianyu Chen \\
-[Paper](https://arxiv.org/abs/2602.09849) | [Project](https://cladernyjorn.github.io/BagelVLA.github.io/)
+RSS 2026 | [Paper](https://arxiv.org/abs/2602.09849) | [Project](https://cladernyjorn.github.io/BagelVLA.github.io/)
 
 - **Intro**: BagelVLA interleaves text, vision, and action reasoning to improve long-horizon manipulation and planning in a unified generative VLA framework.
 
@@ -40,26 +53,26 @@ ICLR 2026 (High Score) | [Paper](https://arxiv.org/abs/2601.03309) | [Project](h
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2025</div><img src='images/plot2craft.png' alt="paper image" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/plot2craft.png' alt="paper image" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**PlotCraft: Pushing the Limits of LLMs for Complex and Interactive Data Visualization**](https://arxiv.org/abs/2511.00010) \\
 Jiajun Zhang\*, **Jianke Zhang**\*, Zeyu Cui, Jiaxi Yang, Lei Zhang, Binyuan Hui, Qiang Liu, Zilei Wang, Liang Wang, Junyang Lin \\
-[Paper](https://arxiv.org/abs/2511.00010) | [Repo](https://github.com/Speakn0w/PlotCraft-Benchmark) | [Code](https://github.com/QwenLM/Qwen3-Coder/tree/main/qwencoder-eval/instruct/PlotCraft) 
+ICML 2026 | [Paper](https://arxiv.org/abs/2511.00010) | [Repo](https://github.com/Speakn0w/PlotCraft-Benchmark) | [Code](https://github.com/QwenLM/Qwen3-Coder/tree/main/qwencoder-eval/instruct/PlotCraft)
 
 - **Intro**: PlotCraft benchmarks complex visualization generation with 1k tasks and 48 chart types, and introduces PlotCraftor to improve hard multi-turn plotting tasks. Used for Qwen3-Coder training.
 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2025</div><img src='images/unicod.png' alt="paper image" width="90%" style="display:block; margin:0 auto;"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/unicod.png' alt="paper image" width="90%" style="display:block; margin:0 auto;"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[**UniCoD: Enhancing Robot Policy via Unified Continuous and Discrete Representation Learning**](https://arxiv.org/abs/2510.10642) \\
-**Jianke Zhang**\*, Yucheng Hu\*, Yanjiang Guo, Xiaoyu Chen, Yichen Liu, Wenna Chen, Chaochao Lu, Jianyu Chen \\
-[Paper](https://arxiv.org/abs/2510.10642)| [Project](https://sites.google.com/view/unicod1)
+[**UniJEPA: Enhancing Robot Policy via Unified Continuous and Discrete Representation Learning**](https://arxiv.org/abs/2510.10642) \\
+**Jianke Zhang**\*, Yucheng Hu\*, Yanjiang Guo, Xiaoyu Chen, Yichen Liu, Chaochao Lu, Jianyu Chen \\
+ICML 2026 | [Paper](https://arxiv.org/abs/2510.10642) | [Project](https://sites.google.com/view/unicod1)
 
-- **Intro**: UniCoD learns from both understanding and future-prediction in continous space (Jepa), using more than 1M instructional manipulation videos to strengthen generalist robot policies.
+- **Intro**: UniJEPA learns from both understanding and future-prediction in continuous space (JEPA), using more than 1M instructional manipulation videos to strengthen generalist robot policies.
 
 </div>
 </div>

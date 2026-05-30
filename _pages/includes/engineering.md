@@ -5,7 +5,7 @@
 <!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Internship</div><img src='images/qwen_logo.png' alt="Qwen Team" width="100%"></div></div>
 <div class='paper-box-text' markdown="1"> -->
 
-<img src='images/qwen-logo.jpg' alt='Qwen logo' style='height: 2em; width: auto; vertical-align: middle; margin-left: 0.35em;'> **Research Intern @ Qwen Team, Alibaba Group** 
+<img src='images/qwen-logo.jpg' alt='Qwen logo' style='height: 2em; width: auto; vertical-align: middle; margin-left: 0.35em;'> **Research Intern @ Qwen Team, Alibaba Group**
 *Mar 2025 – Oct 2025* &nbsp; | &nbsp; Beijing, China
 
 - Built an evaluation framework for **[VLM4VLA](#pub-vlm4vla)**, validating vision-language models on robotic operation tasks.
@@ -18,10 +18,10 @@
 <!-- <div class='paper-box'><div class='paper-box-text' markdown="1"> -->
 
 <img src='images/seed-logo.jpg' alt='Seed logo' style='height: 4em; width: auto; vertical-align: middle; margin-left: 0.35em;'> **Research Intern @ Seed Robotics, ByteDance Group**
-*Oct 2025 – Present* &nbsp; | &nbsp; Beijing, China
+*Oct 2025 – May 2026* &nbsp; | &nbsp; Beijing, China
 
 - **[BagelVLA](#pub-bagelvla)**: large unified MLLM in VLA with Bagel for long-horizon manipulation, covering understanding, world modeling, and robotic control.
-- (Recently working on): Exploring mechanisms of unified models + world models + action in VLA architecture for next-generation VLA design.
+- **[UAM](#pub-uam)**: explored how unified models and world models interact with actions in VLA training, providing a dual-stream perspective on forgetting and guidance for next-generation VLA design.
 
 <!-- </div>
 </div> -->
